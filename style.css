@@ -1,0 +1,27 @@
+body{
+    font-family: Arial;
+    margin:0;
+}
+
+header{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+section{
+    padding:20px;
+}
+
+.project{
+    border:1px solid #ddd;
+    padding:10px;
+    margin:10px;
+}
+
+button{
+    background:blue;
+    color:white;
+    padding:10px;
+}
